@@ -145,7 +145,7 @@ export default function CareersPage() {
             Open positions
           </h2>
           <p className="mt-2 text-sm text-[#0B0B0B]/45">
-            All roles are remote-first. We work async with overlap hours.
+            All roles are full-time and remote-first. We work async with overlap hours.
           </p>
 
           <div className="mt-10 space-y-6">
@@ -155,14 +155,8 @@ export default function CareersPage() {
                 className="glass-card p-8 rounded-[18px]"
               >
                 <div className="flex flex-wrap items-center gap-2 mb-1">
-                  <span className="px-2.5 py-0.5 rounded-[8px] bg-[#2563EB]/5 border border-[#2563EB]/10 text-[11px] font-medium text-[#2563EB] uppercase tracking-wider">
-                    {role.team}
-                  </span>
-                  <span className="px-2.5 py-0.5 rounded-[8px] bg-[#0B0B0B]/4 border border-[#0B0B0B]/6 text-[11px] font-medium text-[#0B0B0B]/50 uppercase tracking-wider">
+                  <span className="px-2.5 py-0.5 rounded-[8px] bg-[#0B0B0B]/4 border border-[#0B0B0B]/6 text-[11px] font-medium text-[#0B0B0B]/45 uppercase tracking-wider">
                     {role.type}
-                  </span>
-                  <span className="px-2.5 py-0.5 rounded-[8px] bg-[#0B0B0B]/4 border border-[#0B0B0B]/6 text-[11px] font-medium text-[#0B0B0B]/50 uppercase tracking-wider">
-                    {role.location}
                   </span>
                 </div>
 

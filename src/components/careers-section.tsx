@@ -7,6 +7,8 @@ import Link from 'next/link'
 const roles = [
   {
     title: 'AI Agent Reliability & Governance Engineer',
+    team: 'Infrastructure',
+    color: '#16A34A',
     type: 'Full-time',
     location: 'Remote',
     description:
@@ -14,6 +16,8 @@ const roles = [
   },
   {
     title: 'Semantic Search, Knowledge Graph & GraphRAG Engineer',
+    team: 'AI',
+    color: '#7C3AED',
     type: 'Full-time',
     location: 'Remote',
     description:
@@ -21,6 +25,8 @@ const roles = [
   },
   {
     title: 'Frontend Engineer',
+    team: 'Product',
+    color: '#2563EB',
     type: 'Full-time',
     location: 'Remote',
     description:
@@ -28,6 +34,8 @@ const roles = [
   },
   {
     title: 'Enterprise Integration Engineer — SAP, Oracle & Beyond',
+    team: 'Platform',
+    color: '#EA580C',
     type: 'Full-time',
     location: 'Remote',
     description:
@@ -58,32 +66,53 @@ export function CareersSection() {
           </div>
         </FadeIn>
 
-        <div className="mt-12 space-y-3">
+        <div className="mt-10 flex items-center gap-2">
+          <span className="text-xs text-[#0B0B0B]/35 font-medium">All roles are</span>
+          <span className="px-2 py-0.5 rounded-[6px] bg-[#0B0B0B]/4 border border-[#0B0B0B]/6 text-[11px] text-[#0B0B0B]/45 font-medium">Full-time</span>
+          <span className="px-2 py-0.5 rounded-[6px] bg-[#0B0B0B]/4 border border-[#0B0B0B]/6 text-[11px] text-[#0B0B0B]/45 font-medium">Remote</span>
+        </div>
+
+        <div className="mt-4 space-y-3">
           {roles.map((role, i) => (
             <FadeIn key={role.title} delay={i * 0.08}>
               <Link href="/careers" className="group block">
-                <div className="glass-card flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-6 rounded-[18px] hover:shadow-[0_4px_20px_rgba(37,99,235,0.06)] transition-all duration-300">
+                <div
+                  className="relative glass-card flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-6 pl-8 rounded-[18px] overflow-hidden transition-all duration-300"
+                  style={{
+                    boxShadow: '0 1px 3px rgba(0,0,0,0.04)',
+                  }}
+                  onMouseEnter={e => {
+                    (e.currentTarget as HTMLDivElement).style.boxShadow = `0 4px 20px ${role.color}12`
+                  }}
+                  onMouseLeave={e => {
+                    (e.currentTarget as HTMLDivElement).style.boxShadow = '0 1px 3px rgba(0,0,0,0.04)'
+                  }}
+                >
+                  {/* Colored left accent bar */}
+                  <div
+                    className="absolute left-0 top-3 bottom-3 w-[3px] rounded-full opacity-50 group-hover:opacity-100 transition-opacity duration-300"
+                    style={{ backgroundColor: role.color }}
+                  />
+
                   <div className="flex-1 min-w-0">
+                    <div className="mb-2">
+                      <span className="px-2 py-0.5 rounded-[6px] bg-[#0B0B0B]/4 border border-[#0B0B0B]/6 text-[10px] font-semibold uppercase tracking-wider text-[#0B0B0B]/45">
+                        {role.type}
+                      </span>
+                    </div>
+
                     <div className="flex items-center gap-2">
-                      <h3 className="text-[15px] font-semibold text-[#0B0B0B] group-hover:text-[#2563EB] transition-colors">
+                      <h3 className="text-[15px] font-semibold text-[#0B0B0B] group-hover:text-[#0B0B0B] transition-colors">
                         {role.title}
                       </h3>
                       <ArrowUpRight
                         size={14}
-                        className="text-[#0B0B0B]/30 group-hover:text-[#2563EB] transition-colors shrink-0"
+                        className="text-[#0B0B0B]/30 group-hover:text-[#0B0B0B]/60 transition-colors shrink-0"
                       />
                     </div>
                     <p className="mt-1.5 text-sm text-[#0B0B0B]/45 leading-relaxed">
                       {role.description}
                     </p>
-                  </div>
-                  <div className="flex items-center gap-2 shrink-0">
-                    <span className="px-2.5 py-1 rounded-[8px] bg-[#2563EB]/5 border border-[#2563EB]/10 text-xs text-[#2563EB] font-medium">
-                      {role.type}
-                    </span>
-                    <span className="px-2.5 py-1 rounded-[8px] bg-[#0B0B0B]/4 border border-[#0B0B0B]/6 text-xs text-[#0B0B0B]/50 font-medium">
-                      {role.location}
-                    </span>
                   </div>
                 </div>
               </Link>

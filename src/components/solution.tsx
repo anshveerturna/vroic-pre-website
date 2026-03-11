@@ -374,7 +374,9 @@ export function HowItWorks() {
               How it works
             </span>
             <h2 className="font-[family-name:var(--font-display)] text-[clamp(2.25rem,5vw,3.75rem)] font-normal tracking-[-0.025em] leading-[1.08] text-[#0B0B0B]">
-              How vroic <span className="italic">works</span>
+              Describe it. Build it.
+              <br />
+              <span className="italic">Run it — reliably.</span>
             </h2>
             <p className="mt-5 text-[16px] sm:text-[17px] text-[#6B6B6B] leading-[1.7] max-w-[480px] mx-auto">
               From natural language to production-grade automation in minutes, not months.

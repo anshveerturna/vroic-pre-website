@@ -215,8 +215,9 @@ export function Problem() {
               >
                 2025 NBER study
               </a>{' '}
-              found that fewer than 5% of enterprises have deployed AI agents into production.
-              The reason isn&apos;t capability — it&apos;s trust.
+              found that while 70% of firms actively use AI, over 80% report
+              zero measurable impact on productivity. The problem isn&apos;t
+              adoption — it&apos;s that the execution layer doesn&apos;t exist yet.
             </p>
           </div>
         </FadeIn>

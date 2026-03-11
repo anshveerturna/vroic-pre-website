@@ -47,10 +47,10 @@ export function Navbar() {
         </div>
 
         <Link
-          href="/#waitlist"
+          href="/contact"
           className="hidden md:inline-flex items-center justify-center px-4 py-2 text-[13px] font-medium text-white bg-[#0B0B0B] rounded-[10px] hover:bg-[#1a1a1a] transition-all duration-200 shadow-[0_1px_3px_rgba(0,0,0,0.12)]"
         >
-          Join the Waitlist
+          Contact
         </Link>
 
         <button
@@ -76,11 +76,11 @@ export function Navbar() {
               </Link>
             ))}
             <Link
-              href="/#waitlist"
+              href="/contact"
               className="block w-full text-center px-4 py-2.5 text-[14px] font-medium text-white bg-[#0B0B0B] rounded-[10px]"
               onClick={() => setMobileOpen(false)}
             >
-              Join the Waitlist
+              Contact
             </Link>
           </div>
         </div>
