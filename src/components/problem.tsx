@@ -201,9 +201,11 @@ export function Problem() {
               The problem
             </span>
             <h2 className="font-[family-name:var(--font-display)] text-[clamp(2.25rem,5vw,3.75rem)] font-normal tracking-[-0.025em] leading-[1.08] text-[#0B0B0B]">
-              Enterprises don&apos;t trust AI agents.
+              AI adoption is high.
               <br />
-              <span className="italic text-[#6B6B6B]">For good reason.</span>
+              <span className="italic text-[#6B6B6B]">
+                Measured impact is still low.
+              </span>
             </h2>
             <p className="mt-6 text-[16px] sm:text-[17px] text-[#6B6B6B] leading-[1.7] max-w-[560px] mx-auto">
               A{' '}
@@ -213,11 +215,11 @@ export function Problem() {
                 rel="noopener noreferrer"
                 className="underline underline-offset-4 decoration-[#2563EB]/30 text-[#2563EB] hover:decoration-[#2563EB] transition-colors"
               >
-                2025 NBER study
+                February 2026 NBER working paper
               </a>{' '}
-              found that while 70% of firms actively use AI, over 80% report
-              zero measurable impact on productivity. The problem isn&apos;t
-              adoption — it&apos;s that the execution layer doesn&apos;t exist yet.
+              found that while roughly 70% of firms actively use AI, more than
+              80% report no impact on productivity or employment over the past
+              three years. Adoption is broad. Measurable gains are still rare.
             </p>
           </div>
         </FadeIn>
